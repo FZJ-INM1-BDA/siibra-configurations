@@ -1,0 +1,62 @@
+{
+	"@type": "siibra/feature/point_distribution/cell_distribution/v0.1",
+	"modality": "somatostatin (SST) - positive cells",
+	"ebrains": {
+		"openminds/Species": "d9875ebd-260e-4337-a637-b62fed4aa91d",
+		"openminds/DatasetVersion": "019f935b-9b63-4f59-98c0-a49e035eb426"
+	},
+	"decoder": {
+		"@type": "siibra/decoder/csv",
+		"delimiter": "\t",
+		"skiprows": 1,
+		"index_col": false,
+		"names": [
+			"x",
+			"y",
+			"z"
+		]
+	},
+	"repository": {
+		"@type": "siibra/repository/dataproxy/v1.0.0",
+		"bucketname": "d-019f935b-9b63-4f59-98c0-a49e035eb426",
+		"folder": "derivatives"
+	},
+	"files": {
+		"SST38": "sub-SST38/sub-SST38_space-CCFv3_desc-cellCentroids_coords.tsv",
+		"SST40": "sub-SST40/sub-SST40_space-CCFv3_desc-cellCentroids_coords.tsv",
+		"SST42": "sub-SST42/sub-SST42_space-CCFv3_desc-cellCentroids_coords.tsv"
+	},
+	"volumes": {
+		"SST38": [
+			{
+				"@type": "siibra/volume/v0.0.1",
+				"name": "light sheet fluorescence microscopy - volumetric reconstruction",
+				"providers": {
+					"nii": "https://data-proxy.ebrains.eu/api/v1/buckets/d-019f935b-9b63-4f59-98c0-a49e035eb426/derivatives/sub-SST38/sub-SST38_space-CCFv3_desc-reconstruction_SPIM.nii.gz"
+				}
+			}
+		],
+		"SST40": [
+			{
+				"@type": "siibra/volume/v0.0.1",
+				"name": "light sheet fluorescence microscopy - volumetric reconstruction",
+				"providers": {
+					"nii": "https://data-proxy.ebrains.eu/api/v1/buckets/d-019f935b-9b63-4f59-98c0-a49e035eb426/derivatives/sub-SST40/sub-SST40_space-CCFv3_desc-reconstruction_SPIM.nii.gz"
+				}
+			}
+		],
+		"SST42": [
+			{
+				"@type": "siibra/volume/v0.0.1",
+				"name": "light sheet fluorescence microscopy - volumetric reconstruction",
+				"providers": {
+					"nii": "https://data-proxy.ebrains.eu/api/v1/buckets/d-019f935b-9b63-4f59-98c0-a49e035eb426/derivatives/sub-SST42/sub-SST42_space-CCFv3_desc-reconstruction_SPIM.nii.gz"
+				}
+			}
+		]
+	},
+	"space": {
+		"@id": "minds/core/referencespace/v1.0.0/265d32a0-3d84-40a5-926f-bf89f68212b9"
+	},
+	"prerelease": true
+}
